@@ -1,0 +1,6 @@
+name = "Rsf"
+defaultTargets = ["Rsf"]
+
+[[lean_lib]]
+name = "Rsf"
+roots = ["Rsf"]
